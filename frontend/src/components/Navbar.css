@@ -1,0 +1,186 @@
+/* ===== NAVBAR WRAPPER ===== */
+.navWrap {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 16px;
+}
+
+/* ===== MAIN NAVBAR ===== */
+.navPill {
+  width: 95%;
+  max-width: 1400px;
+  background: #ffffff;
+  border-radius: 999px;
+  padding: 12px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* ===== BRAND ===== */
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.brandImage {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+.brandText {
+  display: flex;
+  flex-direction: column;
+}
+
+.brandName {
+  font-weight: 900;
+  font-size: 18px;
+  color: #f59e0b;
+}
+
+.brandSub {
+  font-size: 12px;
+  color: #64748b;
+}
+
+/* ===== NAV LINKS ===== */
+.navLinks {
+  display: flex;
+  gap: 28px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navLinks li {
+  font-size: 15px;
+  font-weight: 700;
+  color: #0f172a;
+  cursor: pointer;
+}
+
+.navLinks li:hover {
+  color: #f59e0b;
+}
+
+/* ===== RIGHT SIDE ===== */
+.navRight {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+/* ===== USER ICON ===== */
+.userMenuWrap {
+  position: relative;
+}
+
+.userMenuBtn {
+  width: 48px;
+  height: 48px;
+  border-radius: 999px;
+  border: none;
+  background: #0f4c5c;
+  color: #ffffff;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 900;
+}
+
+.userAvatar {
+  font-size: 14px;
+}
+
+/* ===== DROPDOWN ===== */
+.userMenu {
+  position: absolute;
+  top: 60px;
+  right: 0;
+  width: 220px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.12);
+  padding: 10px;
+  z-index: 1000;
+}
+
+.userMenuHeader {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+.userMenuName {
+  font-weight: 800;
+  font-size: 14px;
+  color: #0f172a;
+}
+
+.userMenuEmail {
+  font-size: 12px;
+  color: #64748b;
+}
+
+.userMenuItem {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  background: none;
+  border: none;
+  text-align: left;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.userMenuItem:hover {
+  background: #f8fafc;
+}
+
+.userMenuItem.danger {
+  color: #b91c1c;
+}
+
+/* ===== LANGUAGE ===== */
+.lang {
+  position: relative;
+}
+
+.langBtn {
+  background: #0f4c5c;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 999px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.langMenu {
+  position: absolute;
+  top: 55px;
+  right: 0;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 12px 24px rgba(0,0,0,0.1);
+  padding: 8px;
+}
+
+.langItem {
+  width: 100%;
+  border: none;
+  background: none;
+  padding: 8px 12px;
+  cursor: pointer;
+  text-align: left;
+}
+
+.langItem:hover {
+  background: #f1f5f9;
+}

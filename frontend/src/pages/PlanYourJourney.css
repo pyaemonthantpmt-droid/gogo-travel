@@ -1,0 +1,1210 @@
+.pyj-wrap {
+  width: 100%;
+  padding: 28px 20px 48px;
+  box-sizing: border-box;
+}
+
+.pyj-pageTitle {
+  max-width: 1180px;
+  margin: 0 auto 18px;
+  padding: 0 4px;
+  font-size: 28px;
+  font-weight: 900;
+  line-height: 1.2;
+  color: #0f2336;
+}
+
+.pyj-grid {
+  max-width: 1180px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 360px 1fr;
+  gap: 24px;
+  align-items: stretch;
+}
+
+.pyj-card {
+  background: linear-gradient(180deg, #f8fbff 0%, #f2f7fb 100%);
+  border: 1px solid rgba(16, 24, 40, 0.06);
+  border-radius: 24px;
+  box-shadow: 0 14px 38px rgba(15, 35, 54, 0.08);
+  padding: 26px;
+}
+
+.pyj-cardTitle {
+  font-size: 20px;
+  font-weight: 900;
+  color: #0f2336;
+  margin-bottom: 18px;
+}
+
+.pyj-field {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.pyj-label {
+  font-size: 14px;
+  font-weight: 800;
+  color: #102a43;
+}
+
+.pyj-select,
+.pyj-input {
+  width: 100%;
+  height: 54px;
+  padding: 0 16px;
+  border: 1px solid rgba(15, 35, 54, 0.12);
+  border-radius: 16px;
+  background: #ffffff;
+  color: #0f2336;
+  font-size: 15px;
+  outline: none;
+  box-sizing: border-box;
+  box-shadow: 0 4px 14px rgba(15, 35, 54, 0.04);
+}
+
+.pyj-select:focus,
+.pyj-input:focus,
+.pyj-textarea:focus {
+  border-color: rgba(45, 123, 136, 0.45);
+  box-shadow: 0 0 0 4px rgba(45, 123, 136, 0.12);
+}
+
+.pyj-hint {
+  font-size: 12px;
+  color: #6b7c93;
+}
+
+.pyj-descCard {
+  min-height: 100%;
+}
+
+.pyj-descBox {
+  background: #ffffff;
+  border: 1px solid rgba(15, 35, 54, 0.08);
+  border-radius: 18px;
+  padding: 18px;
+  min-height: 260px;
+}
+
+.pyj-descP {
+  margin: 0 0 14px;
+  color: #304b63;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.pyj-below {
+  max-width: 1280px;
+  margin: 34px auto 0;
+  padding: 0 8px 40px;
+}
+
+.pyj-section {
+  margin-top: 34px;
+}
+
+.pyj-sectionHead {
+  max-width: 1100px;
+  margin: 0 auto 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.pyj-sectionTitle {
+  font-size: 22px;
+  font-weight: 900;
+  color: #0f2336;
+}
+
+.pyj-sectionMeta {
+  font-size: 14px;
+  font-weight: 800;
+  color: #5c7393;
+}
+
+.pyj-carousel {
+  width: 100%;
+  position: relative;
+  padding: 0 56px;
+  box-sizing: border-box;
+}
+
+.pyj-row {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 22px;
+  flex-wrap: nowrap;
+}
+
+.pyj-placeCard {
+  width: 320px;
+  min-width: 320px;
+  background: #ffffff;
+  border: 1px solid rgba(16, 24, 40, 0.08);
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 10px 28px rgba(15, 35, 54, 0.07);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+
+.pyj-placeCard:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 18px 34px rgba(15, 35, 54, 0.1);
+}
+
+.pyj-placeCard.isSelected {
+  border-color: #2d7b88;
+  box-shadow: 0 18px 36px rgba(45, 123, 136, 0.16);
+}
+
+.pyj-placeCardRelax {
+  width: 340px;
+  min-width: 340px;
+}
+
+.pyj-placeImg {
+  position: relative;
+  width: 100%;
+  height: 190px;
+  background: #e9eef3;
+  overflow: hidden;
+}
+
+.pyj-placeImgRelax {
+  height: 220px;
+}
+
+.pyj-placeImg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.pyj-placeFallback {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #e8edf3 0%, #d8e2ea 100%);
+}
+
+.pyj-inlineNearBtn {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  height: 38px;
+  padding: 0 16px;
+  border: none;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.96);
+  color: #184b57;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+  transition: 0.18s ease;
+}
+
+.pyj-inlineNearBtn:hover {
+  transform: translateY(-1px);
+}
+
+.pyj-inlineNearBtn.isActive {
+  background: #2d7b88;
+  color: #ffffff;
+}
+
+.pyj-mapBtn {
+  position: absolute;
+  right: 16px;
+  bottom: 16px;
+  width: 48px;
+  height: 48px;
+  border: none;
+  border-radius: 999px;
+  background: #ffffff;
+  color: #e64567;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  cursor: pointer;
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.16);
+}
+
+.pyj-mapBtn:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.pyj-mapBtn.isActive {
+  background: #2d7b88;
+  color: #ffffff;
+}
+
+.pyj-placeBody {
+  padding: 18px 18px 20px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.pyj-placeBodyRelax {
+  padding: 18px 18px 20px;
+}
+
+.pyj-placeTitle {
+  font-size: 18px;
+  line-height: 1.3;
+  font-weight: 900;
+  color: #0f2336;
+  margin-bottom: 10px;
+}
+
+.pyj-placeMetaRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.pyj-ratingChip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #f8e6a8;
+  color: #8c6400;
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.pyj-priceText {
+  font-size: 15px;
+  font-weight: 900;
+  color: #0f2336;
+}
+
+.pyj-phoneLine {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #566273;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.pyj-amenitiesGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px 14px;
+  margin-bottom: 12px;
+}
+
+.pyj-amenityRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #667085;
+  font-size: 13px;
+}
+
+.pyj-amenityIcon {
+  color: #6b7280;
+  display: inline-flex;
+}
+
+.pyj-amenityText {
+  line-height: 1.3;
+}
+
+.pyj-placeLoc {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #64748b;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.pyj-placeLocRelax {
+  margin-top: 14px;
+  margin-bottom: 0;
+}
+
+.pyj-pin {
+  color: #ea4c89;
+  display: inline-flex;
+}
+
+.pyj-placeDesc {
+  color: #5d6c7c;
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0 0 18px;
+  font-style: italic;
+}
+
+.pyj-placeDescRelax {
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.pyj-placeActions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: auto;
+}
+
+.pyj-placeActionsDefault,
+.pyj-placeActionsRelax {
+  justify-content: flex-start;
+}
+
+.pyj-btn,
+.pyj-btnGhost,
+.pyj-bookBtn {
+  border: none;
+  border-radius: 16px;
+  min-height: 48px;
+  padding: 12px 18px;
+  font-size: 15px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.18s ease;
+}
+
+.pyj-btn,
+.pyj-bookBtn {
+  background: #2d7b88;
+  color: #ffffff;
+}
+
+.pyj-btn:hover,
+.pyj-bookBtn:hover {
+  opacity: 0.94;
+}
+
+.pyj-btn.isSelected {
+  background: #1f6773;
+}
+
+.pyj-btnGhost {
+  background: #e3edf0;
+  color: #67828a;
+}
+
+.pyj-btnGhost:hover {
+  background: #d7e5e9;
+}
+
+.pyj-btnGhost:disabled,
+.pyj-btn:disabled,
+.pyj-bookBtn:disabled,
+.pyj-qtyBtn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.pyj-arrows {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.pyj-arrowBtn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 42px;
+  height: 42px;
+  border: none;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #2f8694 0%, #256c77 100%);
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 900;
+  cursor: pointer;
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 12px 24px rgba(37, 108, 119, 0.24);
+  transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
+  z-index: 2;
+}
+
+.pyj-arrowBtn:hover {
+  transform: translateY(-50%) scale(1.06);
+  box-shadow: 0 16px 28px rgba(37, 108, 119, 0.3);
+  background: linear-gradient(180deg, #3694a3 0%, #215f69 100%);
+}
+
+.pyj-arrowBtn:active {
+  transform: translateY(-50%) scale(0.98);
+}
+
+.pyj-arrowBtn:first-child {
+  left: 2px;
+}
+
+.pyj-arrowBtn:last-child {
+  right: 2px;
+}
+
+.pyj-bookCard {
+  max-width: 1180px;
+  margin: 34px auto 40px;
+  padding: 20px;
+  border-radius: 24px;
+  background: #ffffff;
+  border: 1px solid rgba(16, 24, 40, 0.08);
+  box-shadow: 0 16px 42px rgba(15, 35, 54, 0.08);
+  display: grid;
+  grid-template-columns: 1.4fr 0.6fr;
+  gap: 20px;
+  align-items: start;
+}
+
+.pyj-bookTitle {
+  font-size: 18px;
+  font-weight: 900;
+  color: #0f2336;
+  margin-bottom: 10px;
+}
+
+.pyj-bookCounts {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+  color: #304b63;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.pyj-bookLists {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.pyj-miniList {
+  border: 1px solid rgba(16, 24, 40, 0.08);
+  border-radius: 16px;
+  padding: 14px;
+  background: #f8fbff;
+}
+
+.pyj-miniHead {
+  font-weight: 900;
+  color: #0f2336;
+  margin-bottom: 8px;
+}
+
+.pyj-miniList ul {
+  margin: 0;
+  padding-left: 18px;
+  color: #304b63;
+}
+
+.pyj-miniEmpty {
+  color: #64748b;
+  font-weight: 700;
+}
+
+.pyj-bookRight {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: flex-end;
+  justify-content: flex-start;
+}
+
+.pyj-totalPrice {
+  font-size: 20px;
+  color: #0f2336;
+  font-weight: 900;
+}
+
+.pyj-bookBtn {
+  width: 190px;
+}
+
+.pyj-modalOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+  z-index: 9999;
+}
+
+.pyj-modal {
+  width: min(720px, 96vw);
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 30px 90px rgba(0, 0, 0, 0.35);
+  overflow: hidden;
+}
+
+.pyj-roomSelectorModal {
+  width: min(1080px, 96vw);
+}
+
+.pyj-modalHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 18px;
+  background: #f6fbff;
+  border-bottom: 1px solid rgba(16, 24, 40, 0.08);
+}
+
+.pyj-modalTitle {
+  font-weight: 900;
+  color: #0f2336;
+}
+
+.pyj-modalClose {
+  border: none;
+  background: transparent;
+  font-size: 24px;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.pyj-modalBody {
+  padding: 18px;
+  display: grid;
+  gap: 12px;
+  overflow-y: auto;
+}
+
+.pyj-modalMeta {
+  display: grid;
+  gap: 6px;
+  font-weight: 800;
+  color: #304b63;
+  border: 1px solid rgba(16, 24, 40, 0.08);
+  border-radius: 14px;
+  padding: 12px;
+  background: #ffffff;
+}
+
+.pyj-modalTotal {
+  font-weight: 900;
+  color: #0f2336;
+  border: 1px solid rgba(16, 24, 40, 0.08);
+  border-radius: 14px;
+  padding: 12px;
+  background: #f6f8fb;
+}
+
+.pyj-textarea {
+  border-radius: 14px;
+  border: 1px solid rgba(15, 35, 54, 0.12);
+  padding: 12px 14px;
+  font-size: 14px;
+  outline: none;
+  min-height: 110px;
+  resize: vertical;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.pyj-modalBtns {
+  padding: 14px 18px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  border-top: 1px solid rgba(16, 24, 40, 0.08);
+}
+
+.pyj-msg {
+  font-weight: 900;
+  color: #0f2336;
+}
+
+.pyj-selectedSub {
+  margin-top: 4px;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.pyj-selectedMeta {
+  margin-top: 6px;
+  color: #475569;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.pyj-relaxModal {
+  max-width: 1080px;
+}
+
+.pyj-relaxDesc {
+  margin: 0 0 14px;
+  color: #475569;
+  line-height: 1.6;
+}
+
+.pyj-relaxTopMeta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 18px;
+  color: #334155;
+  font-size: 14px;
+}
+
+.pyj-roomGridHead,
+.pyj-roomGridRow {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 180px;
+  gap: 16px;
+  align-items: center;
+}
+
+.pyj-roomGridHead {
+  padding: 0 14px 8px;
+  font-size: 13px;
+  font-weight: 900;
+  color: #475569;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.pyj-roomGridBody {
+  display: grid;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.pyj-roomGridRow {
+  border: 1px solid #dbe3ea;
+  border-radius: 14px;
+  padding: 14px 16px;
+  background: #ffffff;
+}
+
+.pyj-roomGridType {
+  min-width: 0;
+}
+
+.pyj-roomName {
+  font-size: 16px;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.pyj-roomMeta {
+  margin-top: 4px;
+  font-size: 13px;
+  color: #64748b;
+}
+
+.pyj-roomGridCell {
+  font-size: 14px;
+  color: #334155;
+}
+
+.pyj-roomPrice {
+  font-size: 16px;
+  font-weight: 800;
+  color: #f59e0b;
+  white-space: nowrap;
+}
+
+.pyj-roomQtyBox {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border: 1px solid #dbe3ea;
+  border-radius: 12px;
+  padding: 8px 10px;
+  background: #f8fafc;
+  min-width: 140px;
+}
+
+.pyj-qtyBtn {
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: 10px;
+  background: #0f4c5c;
+  color: #fff;
+  font-size: 20px;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.pyj-qtyValue {
+  min-width: 24px;
+  text-align: center;
+  font-weight: 900;
+  color: #0f2336;
+}
+
+.pyj-roomSummary {
+  margin-top: 14px;
+  padding: 14px;
+  border-radius: 12px;
+  background: #f8fafc;
+  color: #334155;
+  font-size: 14px;
+  border: 1px solid #e2e8f0;
+}
+
+.pyj-roomSummaryLine {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 4px 0;
+}
+
+.pyj-roomWarn {
+  margin-top: 10px;
+  color: #b91c1c;
+  font-weight: 800;
+}
+
+.pyj-bookingSummaryBox {
+  margin-top: 14px;
+  padding: 14px;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  background: #f8fafc;
+}
+
+.pyj-bookingSummaryTitle {
+  font-size: 15px;
+  font-weight: 800;
+  margin-bottom: 10px;
+  color: #0f172a;
+}
+
+.pyj-bookingSummaryRow {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid #e5e7eb;
+  font-size: 14px;
+  color: #334155;
+}
+
+.pyj-bookingSummaryRow:last-child {
+  border-bottom: none;
+}
+
+.pyj-bookingSummaryHotel {
+  align-items: flex-start;
+}
+
+.pyj-bookingHotelTitle {
+  font-weight: 900;
+  color: #0f172a;
+  margin-bottom: 4px;
+}
+
+.pyj-bookingHotelMeta {
+  text-align: right;
+  font-weight: 800;
+  color: #334155;
+}
+
+.pyj-relaxSelectedList {
+  list-style: none;
+  padding-left: 0 !important;
+}
+
+.pyj-relaxSelectedItem {
+  padding: 10px 0;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.pyj-relaxSelectedItem:last-child {
+  border-bottom: none;
+}
+
+.pyj-relaxSelectedHotel {
+  font-weight: 900;
+  color: #0f2336;
+}
+
+.pyj-idWrap,
+.pyj-nrcWrap {
+  display: grid;
+  gap: 8px;
+}
+
+.pyj-nrcLabel {
+  font-weight: 700;
+  color: #0f2336;
+}
+
+.pyj-nrcRow {
+  display: grid;
+  grid-template-columns: 88px 20px minmax(140px, 1fr) 96px 110px;
+  gap: 8px;
+  align-items: center;
+}
+
+.pyj-passportRow {
+  display: grid;
+  grid-template-columns: minmax(180px, 220px) minmax(240px, 1fr);
+  gap: 10px;
+  align-items: center;
+}
+
+.pyj-nrcSlash {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 900;
+  color: #0f2336;
+  line-height: 1;
+}
+
+.pyj-nrcPreview {
+  margin-top: 2px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #475569;
+}
+
+.pyj-error {
+  font-size: 12px;
+  font-weight: 700;
+  color: #b91c1c;
+}
+
+.pyj-payWrap {
+  display: grid;
+  gap: 10px;
+}
+
+.pyj-payLabel {
+  font-size: 13px;
+  font-weight: 700;
+  color: #1f3b52;
+}
+
+.pyj-payOptions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.pyj-payOption {
+  border: 1px solid rgba(15, 35, 54, 0.12);
+  background: #fff;
+  color: #0f2336;
+  border-radius: 12px;
+  padding: 10px 14px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.pyj-payOption.active {
+  background: #2f6f7b;
+  color: #fff;
+  border-color: #2f6f7b;
+}
+
+.pyj-kbzBox {
+  border: 1px solid rgba(16, 24, 40, 0.1);
+  border-radius: 16px;
+  background: #f8fbff;
+  padding: 14px;
+  display: grid;
+  gap: 14px;
+}
+
+.pyj-kbzTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  gap: 16px;
+}
+
+.pyj-kbzTitle {
+  font-size: 18px;
+  font-weight: 900;
+  color: #0f2336;
+}
+
+.pyj-kbzHint {
+  margin-top: 4px;
+  font-size: 13px;
+  color: #64748b;
+}
+
+.pyj-kbzAmount {
+  font-size: 20px;
+  font-weight: 900;
+  color: #1d5c67;
+  white-space: nowrap;
+}
+
+.pyj-kbzBody {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 18px;
+  align-items: start;
+}
+
+.pyj-kbzQrWrap {
+  background: #fff;
+  border: 1px solid rgba(16, 24, 40, 0.08);
+  border-radius: 16px;
+  padding: 14px;
+  text-align: center;
+}
+
+.pyj-kbzQr {
+  width: 100%;
+  max-width: 180px;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+}
+
+.pyj-kbzSmall {
+  margin-top: 8px;
+  font-size: 12px;
+  color: #64748b;
+  font-weight: 700;
+}
+
+.pyj-kbzInfo {
+  display: grid;
+  gap: 10px;
+}
+
+.pyj-kbzStep {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  color: #304b63;
+  font-size: 14px;
+}
+
+.pyj-kbzStepNo {
+  width: 24px;
+  height: 24px;
+  border-radius: 999px;
+  background: #29657b;
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 900;
+  flex-shrink: 0;
+}
+
+.pyj-kbzField {
+  display: grid;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #29657b;
+}
+
+@media (max-width: 1200px) {
+  .pyj-grid,
+  .pyj-pageTitle,
+  .pyj-bookCard {
+    max-width: 1000px;
+  }
+
+  .pyj-sectionHead {
+    max-width: 1000px;
+  }
+
+  .pyj-row {
+    gap: 18px;
+  }
+
+  .pyj-placeCard {
+    width: 300px;
+    min-width: 300px;
+  }
+
+  .pyj-placeCardRelax {
+    width: 320px;
+    min-width: 320px;
+  }
+
+  .pyj-carousel {
+    padding: 0 48px;
+  }
+}
+
+@media (max-width: 980px) {
+  .pyj-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pyj-bookCard {
+    grid-template-columns: 1fr;
+  }
+
+  .pyj-bookLists {
+    grid-template-columns: 1fr;
+  }
+
+  .pyj-row {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 900px) {
+  .pyj-roomGridHead {
+    display: none;
+  }
+
+  .pyj-roomGridRow {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .pyj-roomQtyBox {
+    justify-self: start;
+  }
+
+  .pyj-amenitiesGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .pyj-passportRow {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .pyj-wrap {
+    padding: 20px 14px 36px;
+  }
+
+  .pyj-pageTitle,
+  .pyj-grid,
+  .pyj-below,
+  .pyj-bookCard,
+  .pyj-sectionHead {
+    max-width: 100%;
+  }
+
+  .pyj-card {
+    padding: 20px;
+  }
+
+  .pyj-carousel {
+    padding: 0;
+  }
+
+  .pyj-row {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .pyj-placeCard,
+  .pyj-placeCardRelax {
+    width: min(100%, 360px);
+    min-width: 0;
+  }
+
+  .pyj-placeImg {
+    height: 200px;
+  }
+
+  .pyj-placeImgRelax {
+    height: 220px;
+  }
+
+  .pyj-arrows {
+    position: static;
+    inset: auto;
+    pointer-events: auto;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 14px;
+  }
+
+  .pyj-arrowBtn {
+    position: static;
+    transform: none;
+  }
+
+  .pyj-arrowBtn:hover,
+  .pyj-arrowBtn:active {
+    transform: none;
+  }
+
+  .pyj-kbzBody {
+    grid-template-columns: 1fr;
+  }
+
+  .pyj-kbzTop {
+    flex-direction: column;
+  }
+
+  .pyj-kbzAmount {
+    white-space: normal;
+  }
+}
+
+@media (max-width: 640px) {
+  .pyj-modal {
+    width: min(560px, 96vw);
+  }
+
+  .pyj-nrcRow {
+    grid-template-columns: 1fr 18px 1.4fr;
+  }
+
+  .pyj-nrcRow > :nth-child(4) {
+    grid-column: 1 / 2;
+  }
+
+  .pyj-nrcRow > :nth-child(5) {
+    grid-column: 2 / 3;
+  }
+
+  .pyj-nrcRow > :nth-child(6) {
+    grid-column: 3 / 4;
+  }
+
+  .pyj-passportRow {
+    grid-template-columns: 1fr;
+  }
+
+  .pyj-bookingSummaryRow,
+  .pyj-roomSummaryLine {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .pyj-bookingHotelMeta {
+    text-align: left;
+  }
+}

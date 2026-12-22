@@ -1,0 +1,213 @@
+/* Review styles placed in components/Review.css to match the component import */
+
+/* Section wrapper */
+.review-section, .review-section--component {
+  padding: 56px 28px 80px;
+  text-align: center;
+  background: #fff;
+}
+
+/* heading */
+.review-heading {
+  color: #f5a623; /* orange */
+  font-weight: 800;
+  letter-spacing: 2px;
+  font-size: 28px;
+  margin-bottom: 36px;
+}
+
+/* grid of three cards */
+.review-grid-wrap {
+  display: flex;
+  justify-content: center;
+  margin: 0 auto;
+  max-width: 1200px;
+}
+.review-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  width: 100%;
+  align-items: start;
+}
+
+/* card */
+.rcard {
+  position: relative;
+  background: #f4f7fb; /* light gray-blue */
+  border-radius: 12px;
+  padding: 56px 28px 28px;
+  box-shadow: none;
+  min-height: 240px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* avatar circle overlapping top */
+.rcard-avatar-wrap {
+  position: absolute;
+  top: -36px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 14px rgba(18,35,52,0.08);
+}
+.rcard-avatar {
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+}
+
+/* fallback blank avatar circle */
+.rcard-avatar--blank {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #e9eef6;
+}
+
+/* card text */
+.rcard-body {
+  margin-top: 8px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+}
+.rcard-text {
+  color: #64707a;
+  line-height: 1.8;
+  font-size: 16px;
+  padding: 10px 6px;
+  margin-bottom: 18px;
+}
+
+/* meta (name & email) */
+.rcard-meta {
+  margin-top: 6px;
+}
+.rcard-name {
+  font-weight: 700;
+  color: #152033;
+  margin-top: 6px;
+}
+.rcard-email {
+  color: #9aa6b0;
+  font-size: 13px;
+  margin-top: 6px;
+}
+.rcard-top{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  margin-bottom:8px;
+}
+
+.rcard-right{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  white-space:nowrap;
+}
+
+.rcard-stars{
+  color:#f6a623;
+  font-weight:900;
+  letter-spacing:1px;
+  font-size:14px;
+}
+
+.rcard-stars-muted{
+  color:#d7dbe2;
+  font-weight:900;
+}
+
+.rcard-rating-num{
+  font-size:12px;
+  color:#fff;
+  font-weight:700;
+}
+
+.rcard-bottom{
+  margin-top:6px;
+}
+
+.rcard-time{
+  font-size:12px;
+  color:#fff;
+}
+
+
+/* controls (dots + arrows) */
+.review-controls {
+  margin-top: 36px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+
+/* dots */
+.review-dots {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: center;
+}
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  background: #e7e9ec;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  transition: background .18s ease, transform .18s ease;
+}
+.dot.active {
+  background: #6d6d6d;
+  transform: scale(1.05);
+}
+
+/* arrows */
+.review-arrows {
+  display: flex;
+  gap: 14px;
+}
+.arrow-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  border: 1px solid rgba(18,35,52,0.06);
+  background: #fff;
+  cursor: pointer;
+  font-size: 20px;
+  line-height: 1;
+  color: #152033;
+  box-shadow: 0 6px 18px rgba(18,35,52,0.04);
+}
+.arrow-btn:hover {
+  transform: translateY(-2px);
+}
+
+/* responsive */
+@media (max-width: 1100px) {
+  .review-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 720px) {
+  .review-grid { grid-template-columns: 1fr; }
+  .review-heading { font-size: 22px; }
+  .rcard { padding: 48px 20px 20px; min-height: auto; }
+  .rcard-text { font-size: 15px; }
+}
